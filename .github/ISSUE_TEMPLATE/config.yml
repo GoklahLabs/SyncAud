@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Falha de segurança
+    url: https://github.com/GoklahLabs/SyncAud/blob/main/SECURITY.md
+    about: Não abra relato público. Escreva para support@goklahlabs.com.br com o assunto "SyncAud - Segurança".
+  - name: Dúvidas e outros assuntos
+    url: https://goklahlabs.com.br/syncaud/
+    about: Para ajuda com o uso, escreva para support@goklahlabs.com.br.
